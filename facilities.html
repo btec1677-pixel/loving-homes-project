@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجع الحيوانات الأليفة - المرافق</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<head>
+<body class="font-cairo">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-2">
+                    <svg class="w-8 h-8 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"></path>
+                    </svg>
+                    <span class="text-2xl font-bold text-amber-600">منتجع الحيوانات الأليفة</span>
+                </a>
+
+                <div class="hidden md:flex gap-8">
+                    <a href="index.html" class="text-lg text-gray-700 hover:text-amber-600 transition-colors">الرئيسية</a>
+                    <a href="facilities.html" class="text-lg text-amber-600 font-semibold transition-colors">المرافق</a>
+                    <a href="packages.html" class="text-lg text-gray-700 hover:text-amber-600 transition-colors">الحزم</a>
+                    <a href="contact.html" class="text-lg text-gray-700 hover:text-amber-600 transition-colors">اتصل بنا</a>
+                </div>
+
+                <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg hover:bg-gray-100">
+                    <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden pb-4 space-y-2">
+                <a href="index.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">الرئيسية</a>
+                <a href="facilities.html" class="block px-4 py-2 rounded-lg bg-amber-100 text-amber-600 font-semibold">المرافق</a>
+                <a href="packages.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">الحزم</a>
+                <a href="contact.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100">اتصل بنا</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-amber-500 to-amber-600 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold mb-6">مرافقنا المتميزة</h1>
+            <p class="text-xl max-w-3xl mx-auto opacity-90">
+                نوفر أحدث المرافق والتجهيزات لضمان راحة وسعادة حيوانك الأليف في بيئة آمنة وفاخرة
+            </p>
+        </div>
+    </section>
+
+    <!-- Facilities Grid -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Facility 1 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">🏠</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">غرف مزدوجة فاخرة</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        غرف واسعة ومريحة بتصميم عصري مخصصة لراحة حيوانك الأليف
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>تدفئة تحت الأرضية</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>تبريد مركزي</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>أسرّة مريحة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>نوافذ طبيعية</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 2 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">🌡️</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">نظام تدفئة وتبريد</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        نظام متطور لتحكم بدرجة الحرارة تحت الأرضية لضمان الراحة على مدار السنة
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>تحكم آلي</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>توزيع متساوي</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>صديق للبيئة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>هادئ تماماً</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 3 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">📺</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">تلفزيون في الغرف</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        شاشات عرض مع محتوى مخصص للحيوانات الأليفة للترفيه
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>برامج خاصة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>موسيقى هادئة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>مقاطع طبيعة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>جودة عالية</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 4 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">🚗</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">خدمة التوصيل</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        خدمة نقل آمنة ومريحة من وإلى منزلك
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>سيارات مجهزة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>سائقون محترفون</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>مواعيد مرنة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>تتبع المسار</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 5 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">🌳</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">مراعي خارجية آمنة</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        مساحات خضراء واسعة ومسيجة بشكل آمن للعب والجري
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>أسوار آمنة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>عشب طبيعي</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>ظلال طبيعية</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>مراقبة دائمة</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 6 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">🩺</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">خدمات بيطرية 24/7</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        فريق بيطري متكامل متاح على مدار الساعة لأي طارئ
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>أطباء مؤهلون</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>عيادة مجهزة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>استجابة فورية</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>فحوصات دورية</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 7 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">👁️</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">مراقبة مستمرة</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        نظام مراقبة بالكاميرات لمتابعة حيوانك الأليف عن بُعد
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>كاميرات HD</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>مشاهدة حية</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>تطبيق موبايل</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>خصوصية مضمونة</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 8 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">🌲</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">تمشية في الغابة</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        رحلات يومية ممتعة في مسارات طبيعية آمنة
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>مسارات آمنة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>مرافقة مدربين</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>مجموعات صغيرة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>جداول منتظمة</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 9 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">🌼</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">مساحة عشب خاصة</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        مناطق خضراء مخصصة لكل حيوان أو مجموعة صغيرة
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>مساحات منفصلة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>عشب مزروع</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>نظافة دائمة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>ألعاب متنوعة</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 10 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">📦</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">حظيرة لعب داخلية</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        مرافق لعب داخلية مكيفة للأيام الحارة أو الممطرة
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>معدات لعب آمنة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>أرضية ناعمة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>تهوية ممتازة</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>ألعاب متنوعة</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Facility 11 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow border border-gray-100">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-4xl">✂️</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">صالة حلاقة وتنظيف</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        خدمات تجميل وحلاقة احترافية بأيدي خبراء
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>حلاقة احترافية</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>استحمام فاخر</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>تقليم أظافر</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-700">
+                            <div class="w-2 h-2 bg-amber-500 rounded-full"></div>
+                            <span>منتجات طبيعية</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">جولة في مرافقنا</h2>
+                <p class="text-xl text-gray-600">شاهد بنفسك جودة المرافق التي نوفرها</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="relative h-80 rounded-xl overflow-hidden shadow-lg group">
+                    <img src="https://images.unsplash.com/photo-1636340629239-008219592d08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBwZXQlMjByb29tJTIwaG90ZWx8ZW58MXx8fHwxNzcyOTEzODU4fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="غرفة فاخرة" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-black/30 flex items-end">
+                        <div class="p-6 text-white">
+                            <h3 class="text-2xl font-semibold">غرف النوم الفاخرة</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative h-80 rounded-xl overflow-hidden shadow-lg group">
+                    <img src="https://images.unsplash.com/photo-1763989979510-e685cea2893c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkb2clMjBwbGF5aW5nJTIwZ3Jhc3MlMjBvdXRkb29yfGVufDF8fHx8MTc3Mjg4Mjk0NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="مراعي خارجية" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-black/30 flex items-end">
+                        <div class="p-6 text-white">
+                            <h3 class="text-2xl font-semibold">مراعي اللعب الخارجية</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative h-80 rounded-xl overflow-hidden shadow-lg group">
+                    <img src="https://images.unsplash.com/photo-1555355571-041985e647e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkb2clMjB3YWxraW5nJTIwZm9yZXN0JTIwdHJhaWx8ZW58MXx8fHwxNzcyOTExMzExfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="مسارات التمشية" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-black/30 flex items-end">
+                        <div class="p-6 text-white">
+                            <h3 class="text-2xl font-semibold">مسارات الغابة الطبيعية</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative h-80 rounded-xl overflow-hidden shadow-lg group">
+                    <img src="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx2ZXRlcmluYXJpYW4lMjBjYXJpbmclMjBwZXR8ZW58MXx8fHwxNzcyOTM3NDY0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="العيادة البيطرية" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-black/30 flex items-end">
+                        <div class="p-6 text-white">
+                            <h3 class="text-2xl font-semibold">العيادة البيطرية</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-amber-50 rounded-2xl p-12 text-center">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">الأمان والراحة أولويتنا</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
+                    جميع مرافقنا مصممة ومجهزة بأعلى معايير الأمان والنظافة. نحن نضمن بيئة آمنة وصحية لحيوانك الأليف مع مراقبة مستمرة ورعاية متخصصة على مدار الساعة.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg class="w-8 h-8 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"></path>
+                        </svg>
+                        <span class="text-xl font-bold">منتجع الحيوانات الأليفة</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        نقدم أفضل رعاية لحيوانك الأليف في بيئة آمنة ومريحة مع خدمات متكاملة على مدار الساعة.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-500 transition-colors">الرئيسية</a></li>
+                        <li><a href="facilities.html" class="text-gray-400 hover:text-amber-500 transition-colors">المرافق</a></li>
+                        <li><a href="packages.html" class="text-gray-400 hover:text-amber-500 transition-colors">الحزم</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-amber-500 transition-colors">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">تواصل معنا</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <span>📞</span>
+                            <span class="text-gray-400">+966 12 345 6789</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span>✉️</span>
+                            <span class="text-gray-400">info@petresort.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span>📍</span>
+                            <span class="text-gray-400">الرياض، المملكة العربية السعودية</span>
+                        </li>
+                    </ul>
+
+                    <div class="flex gap-4 mt-6">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-amber-500 transition-colors">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-amber-500 transition-colors">
+                            <span>📷</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-amber-500 transition-colors">
+                            <span>🐦</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 منتجع الحيوانات الأليفة. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
